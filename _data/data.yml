@@ -143,12 +143,7 @@ publications:
     intro: |
       My **selected publications** are as follows (See more in my <a href="https://starsuzi.github.io/assets/CV.pdf">CV</a>):
     papers:
-
-      - title: "Follow the Entities: A Corpus Map for Agentic Search"
-        link: "https://arxiv.org/abs/2609.37226"
-        authors: <b>Soyeong Jeong</b>, Sujay Kumar Jauhar, Sung Ju Hwang, and Andrew Joohun Nam
-        conference: "arXiv preprint"
-
+    
       - title: "TIDE: Proactive Multi-Problem Discovery via Template-Guided Iteration"
         link: "https://arxiv.org/abs/2606.04743"
         authors: <b>Soyeong Jeong</b>, Jinheon Baek, Minki Kang, and Sung Ju Hwang
@@ -157,11 +152,6 @@ publications:
       - title: "Real-Time Indexing from Pixels for Screenshot Retrieval"
         link: "https://arxiv.org/pdf/2611.18516v1"
         authors: Dayoon Ko, Yichuan Wang, <b>Soyeong Jeong</b>, Joseph E Gonzalez, Gunhee Kim, Sewon Min
-        conference: "arXiv preprint"
-
-      - title: "Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery"
-        link: "https://arxiv.org/pdf/2610.32195v1"
-        authors: Dongki Kim, Sangwoo Park, Jinheon Baek, <b>Soyeong Jeong</b>, Sung Ju Hwang
         conference: "arXiv preprint"
 
       - title: "RunningTab: Direct Workspace Interaction with Environment-Side Tabs"
@@ -194,6 +184,16 @@ publications:
         authors: Sangwoo Park, Jinheon Baek, <b>Soyeong Jeong</b>, and Sung Ju Hwang
         conference: "arXiv preprint"
 
+      - title: "Follow the Entities: A Corpus Map for Agentic Search"
+        link: "https://arxiv.org/abs/2609.37226"
+        authors: <b>Soyeong Jeong</b>, Sujay Kumar Jauhar, Sung Ju Hwang, and Andrew Joohun Nam
+        conference: "International Conference on Learning Representations <b>(ICLR)}, 2027.</b>"
+    
+      - title: "Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery"
+        link: "https://arxiv.org/pdf/2610.32195v1"
+        authors: Dongki Kim, Sangwoo Park, Jinheon Baek, <b>Soyeong Jeong</b>, Sung Ju Hwang
+        conference: "International Conference on Learning Representations <b>(ICLR)}, 2027.</b>"
+
       - title: "When Thoughts Meet Facts: Reusable Reasoning for Long-Context LMs"
         link: "https://arxiv.org/abs/2510.07499"
         authors: <b>Soyeong Jeong</b>, Taehee Jung, Sung Ju Hwang, Joo-Kyung Kim, and Dongyeop Kang
@@ -202,7 +202,7 @@ publications:
       - title: "UniversalRAG: Retrieval-Augmented Generation over Multiple Corpora with Diverse Modalities and Granularities"
         link: "https://arxiv.org/pdf/2504.20734"
         authors: Woongyeong Yeo*, Kangsan Kim*, <b>Soyeong Jeong</b>, Jinheon Baek, and Sung Ju Hwang
-        conference: "Association for Computational Linguistics <b>(ACL), 2026.</b>"
+        conference: "Association for Computational Linguistics <b>(ACL), 2026. (Oral)</b>"
 
       - title: "Unified Multi-Modal Interleaved Document Representation for Information Retrieval"
         link: "https://arxiv.org/pdf/2410.02729"
