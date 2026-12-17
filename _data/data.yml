@@ -187,12 +187,12 @@ publications:
       - title: "Follow the Entities: A Corpus Map for Agentic Search"
         link: "https://arxiv.org/abs/2609.37226"
         authors: <b>Soyeong Jeong</b>, Sujay Kumar Jauhar, Sung Ju Hwang, and Andrew Joohun Nam
-        conference: "International Conference on Learning Representations <b>(ICLR)}, 2027.</b>"
+        conference: "International Conference on Learning Representations <b>(ICLR), 2027.</b>"
     
       - title: "Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery"
         link: "https://arxiv.org/pdf/2610.32195v1"
         authors: Dongki Kim, Sangwoo Park, Jinheon Baek, <b>Soyeong Jeong</b>, Sung Ju Hwang
-        conference: "International Conference on Learning Representations <b>(ICLR)}, 2027.</b>"
+        conference: "International Conference on Learning Representations <b>(ICLR), 2027.</b>"
 
       - title: "When Thoughts Meet Facts: Reusable Reasoning for Long-Context LMs"
         link: "https://arxiv.org/abs/2510.07499"
@@ -352,5 +352,5 @@ skills:
         level: 60%
 
 footer: >
-    Last updated on October 2, 2026 <i class="fas fa-heart"></i> Soyeong Jeong
+    Last updated on December 18, 2026 <i class="fas fa-heart"></i> Soyeong Jeong
    # Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
